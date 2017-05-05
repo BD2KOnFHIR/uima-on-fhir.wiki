@@ -22,10 +22,10 @@
 * FHIR: https://www.hl7.org/fhir/index.html
 * FHIR W5: https://www.hl7.org/fhir/w5.html
 * org.eclipse.mdht.git: http://git.eclipse.org/c/mdht/org.eclipse.mdht.git
-** Clone
-*** git://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
-*** ssh://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
-*** http://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
+ * Clone
+  * git://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
+  * ssh://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
+  * http://git.eclipse.org/gitroot/mdht/org.eclipse.mdht.git
 
 ### UIMA
 * https://uima.apache.org/index.html
