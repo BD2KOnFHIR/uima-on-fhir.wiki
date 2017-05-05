@@ -7,8 +7,13 @@
 
 ## UIMA CAS types
 
+
+|UIMA type|FHIR type|Note|
+|------|-------------------|-------|
 |uima.cas.String|org.hl7.fhir.String|FHIRString|
 |uima.cas.Boolean|org.hl7.fhir.Boolean|FHIRBoolean|
-|uima.case.Integer|org.hl7.fhir.Integer|FHIRInteger|
+|uima.cas.Integer|org.hl7.fhir.Integer|FHIRInteger|
+|uima.cas.FSArray|||
+|uima.cas.TOP|||
 
 ## Useful Links
